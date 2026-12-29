@@ -1,0 +1,237 @@
+{
+  "name": "Сверка калькуляций ремонта",
+  "nodes": [
+    {
+      "id": "c8304f58-57f5-436e-9da6-309a8ce0a8bd",
+      "name": "Запустить пример",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "41315487-5f5b-49ce-8d68-8bcaf6ddf86c",
+      "name": "Две учебные калькуляции",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ],
+      "parameters": {
+        "jsCode": "// Два учебных файла Excel встроены в пример.\nreturn [{ json: {}, binary: {\n  \"A\": {\n    \"data\": \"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\",\n    \"fileName\": \"A.xlsx\",\n    \"mimeType\": \"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet\",\n    \"fileExtension\": \"xlsx\"\n  },\n  \"B\": {\n    \"data\": \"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\",\n    \"fileName\": \"B.xlsx\",\n    \"mimeType\": \"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet\",\n    \"fileExtension\": \"xlsx\"\n  }\n} }];"
+      }
+    },
+    {
+      "id": "8a7ba567-4fe4-4669-9801-81a9b56395b0",
+      "name": "Загрузить свои таблицы",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.2,
+      "position": [
+        220,
+        250
+      ],
+      "parameters": {
+        "formTitle": "Сверка калькуляций",
+        "formDescription": "Загрузите два файла XLSX. Первый лист каждого файла должен начинаться с заголовков Код, Деталь, Работа, Сумма, ₽ (последний заголовок — одно поле).",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "A",
+              "fieldType": "file",
+              "multipleFiles": false,
+              "acceptFileTypes": ".xlsx",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "B",
+              "fieldType": "file",
+              "multipleFiles": false,
+              "acceptFileTypes": ".xlsx",
+              "requiredField": true
+            }
+          ]
+        },
+        "options": {}
+      },
+      "webhookId": "2c57daf2-6325-4d3b-a16c-180583401f16"
+    },
+    {
+      "id": "a6882dd5-6dbe-48ed-abf4-cb62f03ddb9c",
+      "name": "Дождаться обеих таблиц",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3,
+      "position": [
+        720,
+        40
+      ],
+      "parameters": {
+        "mode": "append"
+      }
+    },
+    {
+      "id": "971b9c11-a6d2-4662-be82-e973e31465a3",
+      "name": "Прочитать Excel А",
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1,
+      "position": [
+        480,
+        -60
+      ],
+      "parameters": {
+        "operation": "xlsx",
+        "binaryPropertyName": "A",
+        "options": {
+          "headerRow": true
+        }
+      },
+      "alwaysOutputData": true
+    },
+    {
+      "id": "2c1a876b-d1fd-45ae-a48d-5e602b93ed73",
+      "name": "Прочитать Excel Б",
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1,
+      "position": [
+        480,
+        140
+      ],
+      "parameters": {
+        "operation": "xlsx",
+        "binaryPropertyName": "B",
+        "options": {
+          "headerRow": true
+        }
+      },
+      "alwaysOutputData": true
+    },
+    {
+      "id": "428bcc18-1973-41a9-b3d9-ed2a2ff7796b",
+      "name": "Результат сверки",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        950,
+        40
+      ],
+      "parameters": {
+        "jsCode": "// Codes identify parts within a repair estimate. Keep the operation in the key:\n// painting and replacing the same part are separate lines.\nconst estimates = [\n  $('Прочитать Excel А').all(),\n  $('Прочитать Excel Б').all(),\n];\nconst groups = new Map();\nconst report = [];\nconst clean = value => String(value ?? '').trim().replace(/\\s+/gu, ' ');\nconst normalized = value => clean(value).toLocaleLowerCase('ru-RU');\nconst amountColumn = 'Сумма, ₽';\n\nfor (const [side, items] of estimates.entries()) {\n  const label = ['А','Б'][side];\n  if (!items.length || items.every(item => !Object.keys(item.json).length)) {\n    throw new Error('В таблице ' + label + ' нет строк для сверки.');\n  }\n  for (const [index, item] of items.entries()) {\n    const row = item.json;\n    for (const field of ['Код','Деталь','Работа',amountColumn]) {\n      if (!clean(row[field])) {\n        throw new Error('Таблица ' + label + ', запись ' + (index + 1) + ': заполните поле «' + field + '».');\n      }\n    }\n    const amount = clean(row[amountColumn]).replace(/\\s/gu,'').replace(',','.');\n    if (!/^-?\\d+(\\.\\d{1,2})?$/.test(amount)) {\n      throw new Error('Таблица ' + label + ', запись ' + (index + 1) + ': укажите сумму в рублях и копейках.');\n    }\n    const key = JSON.stringify([normalized(row.Код), normalized(row.Работа)]);\n    if (!groups.has(key)) groups.set(key, [[],[]]);\n    groups.get(key)[side].push({code:clean(row.Код), part:clean(row.Деталь), work:clean(row.Работа), cents:Math.round(Number(amount)*100)});\n  }\n}\n\nfor (const [left, right] of groups.values()) {\n  const reference = left[0] ?? right[0];\n  const duplicate = left.length > 1 || right.length > 1;\n  const differentName = left.length && right.length && normalized(left[0].part) !== normalized(right[0].part);\n  const comparable = !duplicate && !differentName && left.length && right.length;\n  const delta = comparable ? (right[0].cents - left[0].cents)/100 : null;\n  let status = 'Совпало';\n  if (duplicate) status = 'Проверить повторы кода и работы';\n  else if (!right.length) status = 'Только в А';\n  else if (!left.length) status = 'Только в Б';\n  else if (differentName) status = 'Проверить наименование';\n  else if (delta !== 0) status = 'Изменилась сумма';\n  const displaySum = rows => rows.length === 1 ? rows[0].cents/100 : null;\n  report.push({json:{'Результат':status,'Код':reference.code,'Работа':reference.work,\n    'Деталь А':left.map(r=>r.part).join(' / '),'Деталь Б':right.map(r=>r.part).join(' / '),\n    'Сумма А, ₽':displaySum(left),'Сумма Б, ₽':displaySum(right),'Разница Б − А, ₽':delta}});\n}\nreturn report.sort((a,b) => Number(a.json.Результат === 'Совпало') - Number(b.json.Результат === 'Совпало'));\n"
+      }
+    },
+    {
+      "id": "db2422ed-8c48-410c-93ff-0ff03472634c",
+      "name": "Скачать отчёт Excel",
+      "type": "n8n-nodes-base.convertToFile",
+      "typeVersion": 1.1,
+      "position": [
+        1200,
+        40
+      ],
+      "parameters": {
+        "operation": "xlsx",
+        "options": {
+          "fileName": "Сверка.xlsx",
+          "sheetName": "Сверка",
+          "headerRow": true
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Запустить пример": {
+      "main": [
+        [
+          {
+            "node": "Две учебные калькуляции",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Две учебные калькуляции": {
+      "main": [
+        [
+          {
+            "node": "Прочитать Excel А",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Прочитать Excel Б",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Загрузить свои таблицы": {
+      "main": [
+        [
+          {
+            "node": "Прочитать Excel А",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Прочитать Excel Б",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Прочитать Excel А": {
+      "main": [
+        [
+          {
+            "node": "Дождаться обеих таблиц",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Прочитать Excel Б": {
+      "main": [
+        [
+          {
+            "node": "Дождаться обеих таблиц",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Дождаться обеих таблиц": {
+      "main": [
+        [
+          {
+            "node": "Результат сверки",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Результат сверки": {
+      "main": [
+        [
+          {
+            "node": "Скачать отчёт Excel",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}
